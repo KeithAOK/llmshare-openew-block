@@ -1,0 +1,1 @@
+Add-Content -Path "$env:SystemRoot\System32\drivers\etc\hosts" -Value "0.0.0.0 openew.app"
